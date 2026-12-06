@@ -69,6 +69,8 @@ To train our models and baselines, please replace `MultiHeadAttention` class in 
 | EL-Att  | bert_el | gpt_el | trans_el |
 | MQA     | bert_mhq | gpt_mhq | trans_mhq |
 | SKV     | bert_21 | gpt_21 | trans_21 |
+| FNet | fnet_model | NA | NA |
+| Linear | linear_model | NA | NA |
 | MHE-Add | model1_2p | model1 | model1 |
 | MHE-Mul | model2_2p | model2 | model2 |
 
